@@ -1,0 +1,252 @@
+@font-face {
+    font-family: Kenith;
+    src: url(fonts/Kanit-Medium.ttf);
+}
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+.main-container{
+    max-width: 1360px;
+    margin: 0 auto ;   
+}
+body{
+    font-family: Kenith;
+    font-size: 15px;
+    background-color:#F0F2F5 ;
+}
+.Header{
+    background-color: black;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header-img img{
+    max-height: 40px;
+    width: 100%;
+}
+.nav >ul{
+   display: flex;
+   gap: 20px;
+}
+.nav >ul >li{
+    list-style-type: none;
+}
+.nav >ul >li >a{
+    text-decoration: none;
+    color: #fff;
+}
+.Toggle{
+    display: none;
+}
+.rightpanel{
+    display: none;
+}
+
+/* Signup section start here */
+.form-user-img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+.form-user-img img{
+    height: 100px;
+}
+.form-main {
+    background-color: #FFFFFF;
+    max-width: 432px;
+    width: 100%;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 25px;
+    margin-bottom: 50px;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+    border-radius: 10px;
+}
+.form-heading h2{
+    color: #1C1E21;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+    line-height: 32px;
+    margin-top: 12px;
+    text-align: center;
+}
+.form-heading h3{
+    color: #606770;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: normal;
+    font-size: 15px;
+    line-height: 24px;
+    text-align: center;
+    margin-bottom: 12px;
+}
+.inputname input{
+    margin-top: 12px;
+    margin-bottom: 12px;
+    width: 170px;
+    padding: 8px;
+    border: 1.5px  solid#CCD0D5;
+    border-radius: 5px;
+}
+.inputname ::placeholder{
+    color: #8D949E;
+}
+.dob span, .gender span{
+    color: #606770;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: normal;
+    font-size: 12px;
+    line-height: 24px;
+}
+.Date, .month, .year{
+    width: 125px;
+    padding: 8px;
+    border: 1.5px  solid#CCD0D5;
+    border-radius: 5px;
+    margin-bottom: 12px;
+}
+.gender-select {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+.male, .female, .custom{
+    width: 100px;
+    padding: 5px;
+    border: 1.5px  solid#CCD0D5;
+    border-radius: 5px;
+}
+.emailfield input{
+    margin-bottom: 12px;
+    width: 370px;
+    padding: 8px;
+    border: 1.5px  solid#CCD0D5;
+    border-radius: 5px;
+}
+.passwordfield input{
+    margin-bottom: 12px;
+    width: 370px;
+    padding: 8px;
+    border: 1.5px  solid#CCD0D5;
+    border-radius: 5px;
+}
+p {
+    color: #777777;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: normal;
+    font-size: 11px;
+    line-height: 14.7px;
+}
+p a{
+    color: #385898;
+    text-decoration: none;
+}
+p a:hover{
+    text-decoration: underline;
+}
+.term{
+    margin-top: 12px;
+    margin-bottom: 15px;
+}
+.button-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.Signup-btn{
+width: 194px;
+height: 36px;
+margin: 10px 0px;
+padding: 0px 32px;
+border-radius: 6px;
+background-color: #119F16;
+font-size: 18px;
+font-family: Helvetica, Arial, sans-serif;
+font-weight: 700;
+text-align: center;
+line-height: 22.68px;
+color: #fff;
+border: none;
+}
+.Signup-btn:hover{
+    background-color: #0e9612;
+    cursor: pointer;
+}
+.account-link{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.account-link a{
+    color: #1877F2;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+.account-link a:hover{
+    text-decoration: underline;
+}
+
+
+
+
+
+
+
+
+/* Media query for responsive start here */
+
+@media (max-width:768px) {
+    .nav{
+        display: none;
+    }
+    .Toggle{
+        display: block;
+    }
+    .rightpanel{
+        display: block;
+        position: fixed;
+        top: 0;
+        left: -280px;
+        width: 250px;
+        height: 55%;
+        background: black;
+        font-family: Kenith;
+        padding-top: 60px;
+        border-bottom: 1px solid #fff;
+        border-left: 1px solid #fff;
+        transition: 0.3s;
+        margin-top: 87px;
+    }
+    .rightpanel hr{
+        margin: 10px;
+    }
+    .rightpanel h3{
+        color: #fff;
+        display: block;
+        padding: 15px;
+    }
+    .rightpanel a{
+        display: block;
+        padding: 15px;
+        text-decoration: none;
+        color: #fff;
+    }
+    .rightpanel a:hover{
+        background-color: #fff;
+        color: black;
+        margin: 2px;
+    }
+    .rightpanel.active{
+        left: 0;
+    }
+}
